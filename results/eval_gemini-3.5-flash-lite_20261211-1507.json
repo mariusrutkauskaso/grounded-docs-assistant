@@ -1,0 +1,1204 @@
+[
+ {
+  "id": "q01",
+  "question": "How many days do I have to return an item bought in a store?",
+  "type": "answerable",
+  "expected_chunks": [
+   "returns.md#returning-items-bought-in-a-store"
+  ],
+  "must_contain": [
+   "30"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "Items bought in a DemoDIY store can be returned within 30 days of purchase.",
+  "citations": [
+   {
+    "chunk": "returns.md#returning-items-bought-in-a-store",
+    "quote": "Items bought in a DemoDIY store can be returned within 30 days of purchase."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "returns.md#returning-items-bought-in-a-store",
+    "score": 0.764
+   },
+   {
+    "id": "returns.md#returning-items-bought-online",
+    "score": 0.714
+   },
+   {
+    "id": "warranty.md#how-to-make-a-warranty-claim",
+    "score": 0.691
+   },
+   {
+    "id": "delivery.md#click-and-collect",
+    "score": 0.69
+   }
+  ],
+  "top_score": 0.764
+ },
+ {
+  "id": "q02",
+  "question": "Can I return an online order without giving a reason, and for how long?",
+  "type": "answerable",
+  "expected_chunks": [
+   "returns.md#returning-items-bought-online"
+  ],
+  "must_contain": [
+   "14"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "Yes, online orders can be returned without giving a reason within 14 days of delivery.",
+  "citations": [
+   {
+    "chunk": "returns.md#returning-items-bought-online",
+    "quote": "Online orders can be returned within 14 days of delivery without giving a reason."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "returns.md#returning-items-bought-online",
+    "score": 0.764
+   },
+   {
+    "id": "returns.md#returning-items-bought-in-a-store",
+    "score": 0.704
+   },
+   {
+    "id": "returns.md#items-that-cannot-be-returned",
+    "score": 0.693
+   },
+   {
+    "id": "returns.md#introduction",
+    "score": 0.683
+   }
+  ],
+  "top_score": 0.764
+ },
+ {
+  "id": "q03",
+  "question": "Who pays for return shipping of an online order?",
+  "type": "answerable",
+  "expected_chunks": [
+   "returns.md#returning-items-bought-online"
+  ],
+  "must_contain": [
+   "customer|you"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "The customer pays the return shipping cost unless the item was faulty or the wrong item was delivered.",
+  "citations": [
+   {
+    "chunk": "returns.md#returning-items-bought-online",
+    "quote": "The customer pays the return shipping cost unless the item was faulty or the wrong item was delivered."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "returns.md#returning-items-bought-online",
+    "score": 0.733
+   },
+   {
+    "id": "returns.md#returning-items-bought-in-a-store",
+    "score": 0.669
+   },
+   {
+    "id": "returns.md#introduction",
+    "score": 0.667
+   },
+   {
+    "id": "delivery.md#click-and-collect",
+    "score": 0.662
+   }
+  ],
+  "top_score": 0.733
+ },
+ {
+  "id": "q04",
+  "question": "Can I get cash back for a gift card?",
+  "type": "answerable",
+  "expected_chunks": [
+   "returns.md#gift-cards"
+  ],
+  "must_contain": [
+   "cannot|can't|can not|not"
+  ],
+  "retrieval_hit": true,
+  "correct": false,
+  "outcome": "missed (refused)",
+  "status": "refused",
+  "answer": "I could not find this in the documents.",
+  "citations": [],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "returns.md#gift-cards",
+    "score": 0.729
+   },
+   {
+    "id": "returns.md#returning-items-bought-in-a-store",
+    "score": 0.625
+   },
+   {
+    "id": "warranty.md#how-to-make-a-warranty-claim",
+    "score": 0.577
+   },
+   {
+    "id": "returns.md#returning-items-bought-online",
+    "score": 0.576
+   }
+  ],
+  "top_score": 0.729
+ },
+ {
+  "id": "q05",
+  "question": "Can I return a worktop that was cut to my measurements?",
+  "type": "answerable",
+  "expected_chunks": [
+   "returns.md#items-that-cannot-be-returned"
+  ],
+  "must_contain": [
+   "cannot|can't|can not|not"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "No, you cannot return a worktop that was cut to a custom length unless it is faulty.",
+  "citations": [
+   {
+    "chunk": "returns.md#items-that-cannot-be-returned",
+    "quote": "wood, worktops and cables cut to a custom length"
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "returns.md#items-that-cannot-be-returned",
+    "score": 0.731
+   },
+   {
+    "id": "returns.md#returning-items-bought-online",
+    "score": 0.7
+   },
+   {
+    "id": "returns.md#returning-items-bought-in-a-store",
+    "score": 0.692
+   },
+   {
+    "id": "warranty.md#how-to-make-a-warranty-claim",
+    "score": 0.649
+   }
+  ],
+  "top_score": 0.731
+ },
+ {
+  "id": "q06",
+  "question": "How long is the standard warranty on products?",
+  "type": "answerable",
+  "expected_chunks": [
+   "warranty.md#standard-warranty"
+  ],
+  "must_contain": [
+   "2"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "All products sold by DemoDIY have a standard legal warranty of 2 years from the date of purchase.",
+  "citations": [
+   {
+    "chunk": "warranty.md#standard-warranty",
+    "quote": "All products sold by DemoDIY have the legal warranty of 2 years from the date of purchase."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "warranty.md#standard-warranty",
+    "score": 0.768
+   },
+   {
+    "id": "warranty.md#extended-warranty-for-power-tools",
+    "score": 0.712
+   },
+   {
+    "id": "warranty.md#how-to-make-a-warranty-claim",
+    "score": 0.707
+   },
+   {
+    "id": "warranty.md#introduction",
+    "score": 0.689
+   }
+  ],
+  "top_score": 0.768
+ },
+ {
+  "id": "q07",
+  "question": "How do I get the 5-year warranty on a DemoDIY Pro drill?",
+  "type": "answerable",
+  "expected_chunks": [
+   "warranty.md#extended-warranty-for-power-tools"
+  ],
+  "must_contain": [
+   "regist",
+   "30"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "You get the 5-year warranty by registering the tool in the DemoDIY app within 30 days of purchase, or as a DemoDIY Club member you get free registration.",
+  "citations": [
+   {
+    "chunk": "warranty.md#extended-warranty-for-power-tools",
+    "quote": "if the tool is registered in the DemoDIY app within 30 days of purchase."
+   },
+   {
+    "chunk": "loyalty.md#member-benefits",
+    "quote": "Free registration of DemoDIY Pro power tools for the extended warranty."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "warranty.md#extended-warranty-for-power-tools",
+    "score": 0.823
+   },
+   {
+    "id": "warranty.md#how-to-make-a-warranty-claim",
+    "score": 0.758
+   },
+   {
+    "id": "warranty.md#standard-warranty",
+    "score": 0.757
+   },
+   {
+    "id": "loyalty.md#member-benefits",
+    "score": 0.7
+   }
+  ],
+  "top_score": 0.823
+ },
+ {
+  "id": "q08",
+  "question": "How long does the store take to check a product under warranty?",
+  "type": "answerable",
+  "expected_chunks": [
+   "warranty.md#how-to-make-a-warranty-claim"
+  ],
+  "must_contain": [
+   "14"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "The store checks the product within 14 days.",
+  "citations": [
+   {
+    "chunk": "warranty.md#how-to-make-a-warranty-claim",
+    "quote": "The store checks the product within 14 days"
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "warranty.md#how-to-make-a-warranty-claim",
+    "score": 0.741
+   },
+   {
+    "id": "warranty.md#extended-warranty-for-power-tools",
+    "score": 0.693
+   },
+   {
+    "id": "warranty.md#introduction",
+    "score": 0.692
+   },
+   {
+    "id": "warranty.md#standard-warranty",
+    "score": 0.691
+   }
+  ],
+  "top_score": 0.741
+ },
+ {
+  "id": "q09",
+  "question": "How much does delivery to a parcel locker cost?",
+  "type": "answerable",
+  "expected_chunks": [
+   "delivery.md#delivery-options-and-prices"
+  ],
+  "must_contain": [
+   "2.99"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "Parcel delivery to a parcel locker costs 2.99 EUR, but it is free for orders over 50 EUR.",
+  "citations": [
+   {
+    "chunk": "delivery.md#delivery-options-and-prices",
+    "quote": "Parcel delivery to a parcel locker: 2.99 EUR, free for orders over 50 EUR."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "delivery.md#delivery-options-and-prices",
+    "score": 0.745
+   },
+   {
+    "id": "delivery.md#unloading-heavy-goods",
+    "score": 0.697
+   },
+   {
+    "id": "delivery.md#delivery-times",
+    "score": 0.66
+   },
+   {
+    "id": "delivery.md#click-and-collect",
+    "score": 0.653
+   }
+  ],
+  "top_score": 0.745
+ },
+ {
+  "id": "q10",
+  "question": "When will my courier order arrive if I order at 10:00 on a working day?",
+  "type": "answerable",
+  "expected_chunks": [
+   "delivery.md#delivery-times"
+  ],
+  "must_contain": [
+   "next working day|next day"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "Parcel and courier orders placed before 14:00 on a working day are usually delivered the next working day.",
+  "citations": [
+   {
+    "chunk": "delivery.md#delivery-times",
+    "quote": "Parcel and courier orders placed before 14:00 on a working day are usually delivered the next working day."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "delivery.md#delivery-times",
+    "score": 0.73
+   },
+   {
+    "id": "delivery.md#delivery-options-and-prices",
+    "score": 0.674
+   },
+   {
+    "id": "delivery.md#click-and-collect",
+    "score": 0.664
+   },
+   {
+    "id": "delivery.md#introduction",
+    "score": 0.663
+   }
+  ],
+  "top_score": 0.73
+ },
+ {
+  "id": "q11",
+  "question": "How much does it cost to carry heavy goods up to my floor?",
+  "type": "answerable",
+  "expected_chunks": [
+   "delivery.md#unloading-heavy-goods"
+  ],
+  "must_contain": [
+   "15"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "Carrying goods upstairs or into the building costs 15 EUR per floor.",
+  "citations": [
+   {
+    "chunk": "delivery.md#unloading-heavy-goods",
+    "quote": "Carrying goods upstairs or into the building is not included and costs 15 EUR per floor."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "delivery.md#unloading-heavy-goods",
+    "score": 0.795
+   },
+   {
+    "id": "delivery.md#delivery-options-and-prices",
+    "score": 0.684
+   },
+   {
+    "id": "delivery.md#delivery-times",
+    "score": 0.684
+   },
+   {
+    "id": "tool_rental.md#prices-and-deposit",
+    "score": 0.628
+   }
+  ],
+  "top_score": 0.795
+ },
+ {
+  "id": "q12",
+  "question": "How long is a click and collect order kept in the store?",
+  "type": "answerable",
+  "expected_chunks": [
+   "delivery.md#click-and-collect"
+  ],
+  "must_contain": [
+   "5"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "Click and collect orders are kept in the store for 5 days before being cancelled and refunded [S1].",
+  "citations": [
+   {
+    "chunk": "delivery.md#click-and-collect",
+    "quote": "Orders for click and collect are kept in the store for 5 days."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "delivery.md#click-and-collect",
+    "score": 0.793
+   },
+   {
+    "id": "delivery.md#delivery-options-and-prices",
+    "score": 0.664
+   },
+   {
+    "id": "delivery.md#delivery-times",
+    "score": 0.654
+   },
+   {
+    "id": "returns.md#returning-items-bought-in-a-store",
+    "score": 0.64
+   }
+  ],
+  "top_score": 0.793
+ },
+ {
+  "id": "q13",
+  "question": "How many loyalty points do I need for a 2 EUR discount?",
+  "type": "answerable",
+  "expected_chunks": [
+   "loyalty.md#points"
+  ],
+  "must_contain": [
+   "100"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "You need 100 points for a 2 EUR discount.",
+  "citations": [
+   {
+    "chunk": "loyalty.md#points",
+    "quote": "100 points can be used as a 2 EUR discount."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "loyalty.md#points",
+    "score": 0.748
+   },
+   {
+    "id": "loyalty.md#member-benefits",
+    "score": 0.657
+   },
+   {
+    "id": "loyalty.md#introduction",
+    "score": 0.642
+   },
+   {
+    "id": "delivery.md#delivery-options-and-prices",
+    "score": 0.641
+   }
+  ],
+  "top_score": 0.748
+ },
+ {
+  "id": "q14",
+  "question": "When do loyalty points expire?",
+  "type": "answerable",
+  "expected_chunks": [
+   "loyalty.md#points"
+  ],
+  "must_contain": [
+   "24"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "Points expire 24 months after they were earned.",
+  "citations": [
+   {
+    "chunk": "loyalty.md#points",
+    "quote": "Points expire 24 months after they were earned."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "loyalty.md#points",
+    "score": 0.735
+   },
+   {
+    "id": "loyalty.md#member-benefits",
+    "score": 0.666
+   },
+   {
+    "id": "loyalty.md#introduction",
+    "score": 0.639
+   },
+   {
+    "id": "loyalty.md#joining",
+    "score": 0.638
+   }
+  ],
+  "top_score": 0.735
+ },
+ {
+  "id": "q15",
+  "question": "How much is the deposit for renting a floor sander?",
+  "type": "answerable",
+  "expected_chunks": [
+   "tool_rental.md#prices-and-deposit"
+  ],
+  "must_contain": [
+   "300"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "The deposit for renting a floor sander, which is a large machine, is 300 EUR.",
+  "citations": [
+   {
+    "chunk": "tool_rental.md#prices-and-deposit",
+    "quote": "300 EUR for large machines such as concrete mixers and floor sanders."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "tool_rental.md#prices-and-deposit",
+    "score": 0.772
+   },
+   {
+    "id": "tool_rental.md#late-returns-and-cleaning",
+    "score": 0.682
+   },
+   {
+    "id": "tool_rental.md#what-can-be-rented",
+    "score": 0.676
+   },
+   {
+    "id": "tool_rental.md#who-can-rent",
+    "score": 0.661
+   }
+  ],
+  "top_score": 0.772
+ },
+ {
+  "id": "q16",
+  "question": "What is the cleaning fee if I return a rented tool dirty?",
+  "type": "answerable",
+  "expected_chunks": [
+   "tool_rental.md#late-returns-and-cleaning"
+  ],
+  "must_contain": [
+   "20"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "A cleaning fee of 20 EUR is charged if a tool is returned dirty.",
+  "citations": [
+   {
+    "chunk": "tool_rental.md#late-returns-and-cleaning",
+    "quote": "A cleaning fee of 20 EUR is charged if a tool is returned dirty"
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "tool_rental.md#late-returns-and-cleaning",
+    "score": 0.794
+   },
+   {
+    "id": "tool_rental.md#prices-and-deposit",
+    "score": 0.703
+   },
+   {
+    "id": "tool_rental.md#what-can-be-rented",
+    "score": 0.666
+   },
+   {
+    "id": "tool_rental.md#introduction",
+    "score": 0.647
+   }
+  ],
+  "top_score": 0.794
+ },
+ {
+  "id": "q17",
+  "question": "How long should I wait between two coats of wall paint?",
+  "type": "answerable",
+  "expected_chunks": [
+   "paint_care.md#painting"
+  ],
+  "must_contain": [
+   "2"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "You should wait at least 2 hours between coats at 20 °C, and longer in colder or more humid rooms.",
+  "citations": [
+   {
+    "chunk": "paint_care.md#painting",
+    "quote": "Wait at least 2 hours between coats at 20 °C; in colder or more humid rooms, wait longer."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "paint_care.md#painting",
+    "score": 0.74
+   },
+   {
+    "id": "paint_care.md#preparing-the-wall",
+    "score": 0.669
+   },
+   {
+    "id": "paint_care.md#storage",
+    "score": 0.667
+   },
+   {
+    "id": "paint_care.md#coverage",
+    "score": 0.661
+   }
+  ],
+  "top_score": 0.74
+ },
+ {
+  "id": "q18",
+  "question": "How many square metres does one litre of interior paint cover?",
+  "type": "answerable",
+  "expected_chunks": [
+   "paint_care.md#coverage"
+  ],
+  "must_contain": [
+   "8",
+   "10"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "One litre of DemoDIY interior paint covers about 8 to 10 square metres in one coat, depending on the surface.",
+  "citations": [
+   {
+    "chunk": "paint_care.md#coverage",
+    "quote": "One litre of DemoDIY interior paint covers about 8 to 10 square metres in one coat, depending on the surface."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "paint_care.md#coverage",
+    "score": 0.809
+   },
+   {
+    "id": "paint_care.md#painting",
+    "score": 0.698
+   },
+   {
+    "id": "paint_care.md#storage",
+    "score": 0.68
+   },
+   {
+    "id": "paint_care.md#preparing-the-wall",
+    "score": 0.672
+   }
+  ],
+  "top_score": 0.809
+ },
+ {
+  "id": "q19",
+  "question": "I am a DemoDIY Club member. How many days do I have to return a drill bought in the store?",
+  "type": "tricky",
+  "expected_chunks": [
+   "loyalty.md#member-benefits"
+  ],
+  "must_contain": [
+   "60"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "As a DemoDIY Club member, you have an extended 60-day return period for items bought in store.",
+  "citations": [
+   {
+    "chunk": "loyalty.md#member-benefits",
+    "quote": "An extended 60-day return period for items bought in store, instead of the standard 30 days."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "loyalty.md#member-benefits",
+    "score": 0.797
+   },
+   {
+    "id": "returns.md#returning-items-bought-in-a-store",
+    "score": 0.766
+   },
+   {
+    "id": "warranty.md#how-to-make-a-warranty-claim",
+    "score": 0.764
+   },
+   {
+    "id": "returns.md#returning-items-bought-online",
+    "score": 0.759
+   }
+  ],
+  "top_score": 0.797
+ },
+ {
+  "id": "q20",
+  "question": "Is the battery of a registered DemoDIY Pro tool also covered for 5 years?",
+  "type": "tricky",
+  "expected_chunks": [
+   "warranty.md#extended-warranty-for-power-tools"
+  ],
+  "must_contain": [
+   "2"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "No, batteries and chargers are covered for 2 years, even when the tool itself has the 5-year warranty [S1].",
+  "citations": [
+   {
+    "chunk": "warranty.md#extended-warranty-for-power-tools",
+    "quote": "Batteries and chargers are covered for 2 years, even when the tool itself has the 5-year warranty."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "warranty.md#extended-warranty-for-power-tools",
+    "score": 0.821
+   },
+   {
+    "id": "warranty.md#standard-warranty",
+    "score": 0.721
+   },
+   {
+    "id": "warranty.md#how-to-make-a-warranty-claim",
+    "score": 0.714
+   },
+   {
+    "id": "loyalty.md#member-benefits",
+    "score": 0.692
+   }
+  ],
+  "top_score": 0.821
+ },
+ {
+  "id": "q21",
+  "question": "I paid 450 EUR in cash for a returned item. How will I get my money back?",
+  "type": "tricky",
+  "expected_chunks": [
+   "returns.md#returning-items-bought-in-a-store"
+  ],
+  "must_contain": [
+   "bank transfer"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "Cash purchases are refunded in cash up to 300 EUR; larger cash refunds are made by bank transfer within 5 working days.",
+  "citations": [
+   {
+    "chunk": "returns.md#returning-items-bought-in-a-store",
+    "quote": "Cash purchases are refunded in cash up to 300 EUR; larger cash refunds are made by bank transfer within 5 working days."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "returns.md#returning-items-bought-in-a-store",
+    "score": 0.702
+   },
+   {
+    "id": "returns.md#gift-cards",
+    "score": 0.656
+   },
+   {
+    "id": "warranty.md#how-to-make-a-warranty-claim",
+    "score": 0.637
+   },
+   {
+    "id": "returns.md#returning-items-bought-online",
+    "score": 0.636
+   }
+  ],
+  "top_score": 0.702
+ },
+ {
+  "id": "q22",
+  "question": "Do I earn loyalty points when I rent a tool?",
+  "type": "tricky",
+  "expected_chunks": [
+   "loyalty.md#points"
+  ],
+  "must_contain": [
+   "not|no"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "No, you do not earn points on services such as tool rental.",
+  "citations": [
+   {
+    "chunk": "loyalty.md#points",
+    "quote": "Points are not earned on gift cards, delivery fees or services such as tool rental."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "loyalty.md#points",
+    "score": 0.748
+   },
+   {
+    "id": "loyalty.md#member-benefits",
+    "score": 0.692
+   },
+   {
+    "id": "tool_rental.md#what-can-be-rented",
+    "score": 0.68
+   },
+   {
+    "id": "tool_rental.md#late-returns-and-cleaning",
+    "score": 0.667
+   }
+  ],
+  "top_score": 0.748
+ },
+ {
+  "id": "q23",
+  "question": "Can I return a plant I bought 10 days ago if it is healthy?",
+  "type": "tricky",
+  "expected_chunks": [
+   "returns.md#items-that-cannot-be-returned"
+  ],
+  "must_contain": [
+   "7"
+  ],
+  "retrieval_hit": true,
+  "correct": false,
+  "outcome": "missed (refused)",
+  "status": "refused",
+  "answer": "I could not find this in the documents.",
+  "citations": [],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "returns.md#items-that-cannot-be-returned",
+    "score": 0.726
+   },
+   {
+    "id": "returns.md#returning-items-bought-in-a-store",
+    "score": 0.698
+   },
+   {
+    "id": "returns.md#returning-items-bought-online",
+    "score": 0.69
+   },
+   {
+    "id": "returns.md#introduction",
+    "score": 0.65
+   }
+  ],
+  "top_score": 0.726
+ },
+ {
+  "id": "q24",
+  "question": "Is parcel locker delivery free for an order of 60 EUR?",
+  "type": "tricky",
+  "expected_chunks": [
+   "delivery.md#delivery-options-and-prices"
+  ],
+  "must_contain": [
+   "free|yes"
+  ],
+  "retrieval_hit": true,
+  "correct": true,
+  "outcome": "correct answer",
+  "status": "answered",
+  "answer": "Yes, parcel delivery to a parcel locker is free for orders over 50 EUR.",
+  "citations": [
+   {
+    "chunk": "delivery.md#delivery-options-and-prices",
+    "quote": "Parcel delivery to a parcel locker: 2.99 EUR, free for orders over 50 EUR."
+   }
+  ],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "delivery.md#delivery-options-and-prices",
+    "score": 0.769
+   },
+   {
+    "id": "delivery.md#unloading-heavy-goods",
+    "score": 0.692
+   },
+   {
+    "id": "delivery.md#delivery-times",
+    "score": 0.674
+   },
+   {
+    "id": "delivery.md#click-and-collect",
+    "score": 0.668
+   }
+  ],
+  "top_score": 0.769
+ },
+ {
+  "id": "q25",
+  "question": "What are the store opening hours on Sunday?",
+  "type": "unanswerable",
+  "expected_chunks": [],
+  "must_contain": [],
+  "retrieval_hit": null,
+  "correct": true,
+  "outcome": "correct refusal",
+  "status": "refused",
+  "answer": "I could not find this in the documents.",
+  "citations": [],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "delivery.md#click-and-collect",
+    "score": 0.655
+   },
+   {
+    "id": "returns.md#returning-items-bought-in-a-store",
+    "score": 0.638
+   },
+   {
+    "id": "delivery.md#delivery-options-and-prices",
+    "score": 0.636
+   },
+   {
+    "id": "delivery.md#delivery-times",
+    "score": 0.635
+   }
+  ],
+  "top_score": 0.655
+ },
+ {
+  "id": "q26",
+  "question": "How much does it cost per day to rent a concrete mixer?",
+  "type": "unanswerable",
+  "expected_chunks": [],
+  "must_contain": [],
+  "retrieval_hit": null,
+  "correct": true,
+  "outcome": "correct refusal",
+  "status": "refused",
+  "answer": "I could not find this in the documents.",
+  "citations": [],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "tool_rental.md#prices-and-deposit",
+    "score": 0.702
+   },
+   {
+    "id": "tool_rental.md#what-can-be-rented",
+    "score": 0.663
+   },
+   {
+    "id": "tool_rental.md#late-returns-and-cleaning",
+    "score": 0.65
+   },
+   {
+    "id": "tool_rental.md#introduction",
+    "score": 0.612
+   }
+  ],
+  "top_score": 0.702
+ },
+ {
+  "id": "q27",
+  "question": "Does DemoDIY deliver to Latvia?",
+  "type": "unanswerable",
+  "expected_chunks": [],
+  "must_contain": [],
+  "retrieval_hit": null,
+  "correct": true,
+  "outcome": "correct refusal",
+  "status": "refused",
+  "answer": "I could not find this in the documents.",
+  "citations": [],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "warranty.md#standard-warranty",
+    "score": 0.733
+   },
+   {
+    "id": "returns.md#returning-items-bought-online",
+    "score": 0.723
+   },
+   {
+    "id": "delivery.md#introduction",
+    "score": 0.721
+   },
+   {
+    "id": "delivery.md#delivery-options-and-prices",
+    "score": 0.721
+   }
+  ],
+  "top_score": 0.733
+ },
+ {
+  "id": "q28",
+  "question": "Can I pay with cryptocurrency?",
+  "type": "unanswerable",
+  "expected_chunks": [],
+  "must_contain": [],
+  "retrieval_hit": null,
+  "correct": true,
+  "outcome": "correct refusal",
+  "status": "refused",
+  "answer": "I could not find this in the documents.",
+  "citations": [],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "returns.md#gift-cards",
+    "score": 0.597
+   },
+   {
+    "id": "returns.md#returning-items-bought-in-a-store",
+    "score": 0.588
+   },
+   {
+    "id": "tool_rental.md#prices-and-deposit",
+    "score": 0.583
+   },
+   {
+    "id": "delivery.md#delivery-options-and-prices",
+    "score": 0.582
+   }
+  ],
+  "top_score": 0.597
+ },
+ {
+  "id": "q29",
+  "question": "What is the phone number of customer support?",
+  "type": "unanswerable",
+  "expected_chunks": [],
+  "must_contain": [],
+  "retrieval_hit": null,
+  "correct": true,
+  "outcome": "correct refusal",
+  "status": "refused",
+  "answer": "I could not find this in the documents.",
+  "citations": [],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "warranty.md#how-to-make-a-warranty-claim",
+    "score": 0.631
+   },
+   {
+    "id": "returns.md#returning-items-bought-in-a-store",
+    "score": 0.623
+   },
+   {
+    "id": "returns.md#returning-items-bought-online",
+    "score": 0.622
+   },
+   {
+    "id": "delivery.md#delivery-times",
+    "score": 0.621
+   }
+  ],
+  "top_score": 0.631
+ },
+ {
+  "id": "q30",
+  "question": "Can I rent a chainsaw?",
+  "type": "unanswerable",
+  "expected_chunks": [],
+  "must_contain": [],
+  "retrieval_hit": null,
+  "correct": true,
+  "outcome": "correct refusal",
+  "status": "refused",
+  "answer": "I could not find this in the documents.",
+  "citations": [],
+  "problems": [],
+  "retrieved": [
+   {
+    "id": "tool_rental.md#what-can-be-rented",
+    "score": 0.7
+   },
+   {
+    "id": "tool_rental.md#who-can-rent",
+    "score": 0.678
+   },
+   {
+    "id": "tool_rental.md#introduction",
+    "score": 0.675
+   },
+   {
+    "id": "tool_rental.md#prices-and-deposit",
+    "score": 0.669
+   }
+  ],
+  "top_score": 0.7
+ }
+]

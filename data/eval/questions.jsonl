@@ -1,0 +1,30 @@
+{"id": "q01", "question": "How many days do I have to return an item bought in a store?", "type": "answerable", "expected_chunks": ["returns.md#returning-items-bought-in-a-store"], "must_contain": ["30"]}
+{"id": "q02", "question": "Can I return an online order without giving a reason, and for how long?", "type": "answerable", "expected_chunks": ["returns.md#returning-items-bought-online"], "must_contain": ["14"]}
+{"id": "q03", "question": "Who pays for return shipping of an online order?", "type": "answerable", "expected_chunks": ["returns.md#returning-items-bought-online"], "must_contain": ["customer|you"]}
+{"id": "q04", "question": "Can I get cash back for a gift card?", "type": "answerable", "expected_chunks": ["returns.md#gift-cards"], "must_contain": ["cannot|can't|can not|not"]}
+{"id": "q05", "question": "Can I return a worktop that was cut to my measurements?", "type": "answerable", "expected_chunks": ["returns.md#items-that-cannot-be-returned"], "must_contain": ["cannot|can't|can not|not"]}
+{"id": "q06", "question": "How long is the standard warranty on products?", "type": "answerable", "expected_chunks": ["warranty.md#standard-warranty"], "must_contain": ["2"]}
+{"id": "q07", "question": "How do I get the 5-year warranty on a DemoDIY Pro drill?", "type": "answerable", "expected_chunks": ["warranty.md#extended-warranty-for-power-tools"], "must_contain": ["regist", "30"]}
+{"id": "q08", "question": "How long does the store take to check a product under warranty?", "type": "answerable", "expected_chunks": ["warranty.md#how-to-make-a-warranty-claim"], "must_contain": ["14"]}
+{"id": "q09", "question": "How much does delivery to a parcel locker cost?", "type": "answerable", "expected_chunks": ["delivery.md#delivery-options-and-prices"], "must_contain": ["2.99"]}
+{"id": "q10", "question": "When will my courier order arrive if I order at 10:00 on a working day?", "type": "answerable", "expected_chunks": ["delivery.md#delivery-times"], "must_contain": ["next working day|next day"]}
+{"id": "q11", "question": "How much does it cost to carry heavy goods up to my floor?", "type": "answerable", "expected_chunks": ["delivery.md#unloading-heavy-goods"], "must_contain": ["15"]}
+{"id": "q12", "question": "How long is a click and collect order kept in the store?", "type": "answerable", "expected_chunks": ["delivery.md#click-and-collect"], "must_contain": ["5"]}
+{"id": "q13", "question": "How many loyalty points do I need for a 2 EUR discount?", "type": "answerable", "expected_chunks": ["loyalty.md#points"], "must_contain": ["100"]}
+{"id": "q14", "question": "When do loyalty points expire?", "type": "answerable", "expected_chunks": ["loyalty.md#points"], "must_contain": ["24"]}
+{"id": "q15", "question": "How much is the deposit for renting a floor sander?", "type": "answerable", "expected_chunks": ["tool_rental.md#prices-and-deposit"], "must_contain": ["300"]}
+{"id": "q16", "question": "What is the cleaning fee if I return a rented tool dirty?", "type": "answerable", "expected_chunks": ["tool_rental.md#late-returns-and-cleaning"], "must_contain": ["20"]}
+{"id": "q17", "question": "How long should I wait between two coats of wall paint?", "type": "answerable", "expected_chunks": ["paint_care.md#painting"], "must_contain": ["2"]}
+{"id": "q18", "question": "How many square metres does one litre of interior paint cover?", "type": "answerable", "expected_chunks": ["paint_care.md#coverage"], "must_contain": ["8", "10"]}
+{"id": "q19", "question": "I am a DemoDIY Club member. How many days do I have to return a drill bought in the store?", "type": "tricky", "expected_chunks": ["loyalty.md#member-benefits"], "must_contain": ["60"]}
+{"id": "q20", "question": "Is the battery of a registered DemoDIY Pro tool also covered for 5 years?", "type": "tricky", "expected_chunks": ["warranty.md#extended-warranty-for-power-tools"], "must_contain": ["2"]}
+{"id": "q21", "question": "I paid 450 EUR in cash for a returned item. How will I get my money back?", "type": "tricky", "expected_chunks": ["returns.md#returning-items-bought-in-a-store"], "must_contain": ["bank transfer"]}
+{"id": "q22", "question": "Do I earn loyalty points when I rent a tool?", "type": "tricky", "expected_chunks": ["loyalty.md#points"], "must_contain": ["not|no"]}
+{"id": "q23", "question": "Can I return a plant I bought 10 days ago if it is healthy?", "type": "tricky", "expected_chunks": ["returns.md#items-that-cannot-be-returned"], "must_contain": ["7"]}
+{"id": "q24", "question": "Is parcel locker delivery free for an order of 60 EUR?", "type": "tricky", "expected_chunks": ["delivery.md#delivery-options-and-prices"], "must_contain": ["free|yes"]}
+{"id": "q25", "question": "What are the store opening hours on Sunday?", "type": "unanswerable", "expected_chunks": [], "must_contain": []}
+{"id": "q26", "question": "How much does it cost per day to rent a concrete mixer?", "type": "unanswerable", "expected_chunks": [], "must_contain": []}
+{"id": "q27", "question": "Does DemoDIY deliver to Latvia?", "type": "unanswerable", "expected_chunks": [], "must_contain": []}
+{"id": "q28", "question": "Can I pay with cryptocurrency?", "type": "unanswerable", "expected_chunks": [], "must_contain": []}
+{"id": "q29", "question": "What is the phone number of customer support?", "type": "unanswerable", "expected_chunks": [], "must_contain": []}
+{"id": "q30", "question": "Can I rent a chainsaw?", "type": "unanswerable", "expected_chunks": [], "must_contain": []}

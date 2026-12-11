@@ -10,7 +10,7 @@ load_dotenv(ROOT / ".env")
 DOCS_DIR = ROOT / "data" / "docs"
 INDEX_DIR = ROOT / "data" / "index"
 
-CHAT_MODEL = os.getenv("GEMINI_CHAT_MODEL", "gemini-3.6-flash")
+CHAT_MODEL = os.getenv("GEMINI_CHAT_MODEL", "gemini-3.5-flash-lite")
 EMBED_MODEL = os.getenv("GEMINI_EMBED_MODEL", "gemini-embedding-001")
 
 # Below this similarity the best source is treated as "not found" and the
